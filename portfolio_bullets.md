@@ -1,0 +1,2 @@
+- Built a healthcare credentialing analytics project to measure turnaround time, rework, payer bottlenecks, and missing-document drivers across provider enrollment workflows.
+- Used SQL-based analysis to identify delay patterns by payer, specialty, and workflow status, supporting targeted process-improvement recommendations.
